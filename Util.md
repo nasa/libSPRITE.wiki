@@ -1,0 +1,1 @@
+This library contains data structures such as linked lists as well as other useful utility functions.
