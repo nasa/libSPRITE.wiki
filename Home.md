@@ -28,6 +28,7 @@ One design constraint is the absence of RAII and exceptions. This is done becaus
 Explicitness is encouraged. This is why we have a library for engineer units, and templated classes for pub/sub. Efforts are made to reduce chances that coding errors are introduced and improve the chance that code reviewers can detect errors early.
 
 ## Getting Started
+To get started, grab the latest (release)[https://github.com/nasa/libSPRITE/releases] or clone the (repository)[https://github.com/nasa/libSPRITE.git]. Follow the instructions in the top level README.md file to build and install.
 
 ## Tutorial
 
