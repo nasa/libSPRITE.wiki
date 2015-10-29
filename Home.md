@@ -23,9 +23,9 @@ These libraries were written with the intent of using them for spacecraft flight
 
 Determinism is emphasized over performance. Code should execute in a repeatable manner as much as possible. Even when moved to systems with varying numbers of cores.
 
-One design constraint is the absence of RAII and exceptions. This is done because some embedded flight systems do not support these features. This is also why the C++ standard library is avoided in the libSPRITE libraries. That does not mean that your applications cannot use these features. Use of the STL, boost, or whatever libraries you wish are fine within the applications you write. Nothing in libSPRITE constrains the decisions you make for your application. This has the effect in the libSPRITE codebase of having a limited subset of C++ (which I sometimes refer to as C+-).
+One design constraint is the absence of RTTI and exceptions. This is done because some embedded flight systems do not support these features. This is also why the C++ standard library is avoided in the libSPRITE libraries. That does not mean that your applications cannot use these features. Use of the STL, boost, or whatever libraries you wish are fine within the applications you write. Nothing in libSPRITE constrains the decisions you make for your application. This has the effect in the libSPRITE codebase of having a limited subset of C++ (which I sometimes refer to as C+-).
 
-Explicitness is encouraged. This is why we have a library for engineer units, and templated classes for pub/sub. Efforts are made to reduce chances that coding errors are introduced and improve the chance that code reviewers can detect errors early.
+Explicitness is encouraged. This is why we have a library for engineering units, and templated classes for pub/sub. Efforts are made to reduce chances that coding errors are introduced and improve the chance that code reviewers can detect errors early.
 
 ## Getting Started
 To get started, grab the latest (release)[https://github.com/nasa/libSPRITE/releases] or clone the (repository)[https://github.com/nasa/libSPRITE.git]. Follow the instructions in the top level README.md file to build and install.
