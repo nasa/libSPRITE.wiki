@@ -1,20 +1,23 @@
 Welcome to the libSPRITE wiki!
 
-## Platform Support
-
-libSPRITE currently uses pthreads. It has been heavily used on Linux and to a much lesser extent on [RTEMS](https://www.rtems.org/). It should theoretical work on systems that compliant with POSIX and POSIX real-time extensions. Note that Unix emulators such as [Cygwin](https://www.cygwin.com/) do not support the necessary real-time extensions.
-
-## Caveats Regarding Real-Time Support
-
-libSPRITE is built as middleware on top of the operating system. Therefore its real-time guarantees cannot be greater than that of the underlying operating system. However, for many applications that run at slower rates (>= 10Hz) Linux typically provides adequate support. You must always consider your application's processing and criticality requirements when determining if any system is "real-time enough" for you.
+libSPRITE is built as middleware on top of the operating system and provides a number of services such as scheduling and data routing through a publish/subscribe system.
 
 ## Libraries
+Follow the links below to learn more about the various libraries that make up libSPRITE.
+
+### (Base)[[lib/Base]]
 ### [[Base]]
 ### [[Units]]
 ### [[Math]]
 ### [[Util]]
 ### [[SRTX]] (Simple RunTime eXecutive)
 ### [[SCALE]] (SRTX Configurability and Adaptability Language Extensions)
+
+## Platform Support
+libSPRITE currently uses pthreads. It has been heavily used on Linux and to a much lesser extent on [RTEMS](https://www.rtems.org/). It should theoretical work on systems that compliant with POSIX and POSIX real-time extensions. Note that Unix emulators such as [Cygwin](https://www.cygwin.com/) do not support the necessary real-time extensions.
+
+## Caveats Regarding Real-Time Support
+libSPRITE is built as middleware on top of the operating system. Therefore its real-time guarantees cannot be greater than that of the underlying operating system. However, for many applications that run at slower rates (>= 10Hz) Linux typically provides adequate support. You must always consider your application's processing and criticality requirements when determining if any system is "real-time enough" for you.
 
 ## Design Rationale
 These libraries were written with the intent of using them for spacecraft flight software, simulations, and other mission critical applications.
