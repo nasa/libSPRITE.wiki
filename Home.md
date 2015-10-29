@@ -5,7 +5,6 @@ libSPRITE is built as middleware on top of the operating system and provides a n
 ## Libraries
 Follow the links below to learn more about the various libraries that make up libSPRITE.
 
-### (Base)[[lib/Base]]
 ### [[Base]]
 ### [[Units]]
 ### [[Math]]
