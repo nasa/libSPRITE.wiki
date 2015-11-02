@@ -32,4 +32,6 @@ To get started, grab the latest [release](https://github.com/nasa/libSPRITE/rele
 
 ## Tutorial
 
+A Tutorial for developing applications using libSPRITE can be found [here](https://github.com/dheater/libSPRITE-tutorial/wiki/Tutorial)
+
 # [[FAQ]]
