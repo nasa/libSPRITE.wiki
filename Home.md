@@ -30,7 +30,7 @@ Explicitness is encouraged. This is why we have a library for engineering units,
 ## Getting Started
 To get started, grab the latest [release](https://github.com/nasa/libSPRITE/releases) or clone the [repository](https://github.com/nasa/libSPRITE.git). Follow the instructions in the top level README.md file to build and install.
 
-## Tutorial
+## [Tutorial](https://github.com/dheater/libSPRITE-tutorial/wiki/Tutorial)
 
 A Tutorial for developing applications using libSPRITE can be found [here](https://github.com/dheater/libSPRITE-tutorial/wiki/Tutorial)
 
